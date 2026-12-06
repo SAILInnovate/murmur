@@ -1,0 +1,6 @@
+.DS_Store
+# build output
+HoldToDictate.app/
+.build/
+# your personal code-signing choice — never commit
+.sign-identity

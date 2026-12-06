@@ -1,15 +1,18 @@
-# Murmur — free, open-source voice dictation for Mac
+# Murmur — the free, open-source voice dictation app for Mac
 
-**Tap a key, talk, tap again — your words are typed into whatever app you're in.**
-Murmur is a tiny native macOS menu-bar app: speech-to-text anywhere (Slack, Notes, your browser, your editor, Terminal…)
-with a Liquid Glass "Dynamic Island" bar that grows out of the top of your screen while you speak.
+## No need for Wispr Flow. No need for Superwhisper. No need for any closed-source dictation tool.
 
-An open-source alternative to paid dictation apps like Wispr Flow and Superwhisper. Free forever, MIT licensed,
-~3,300 lines of Swift, no account, no subscription, no telemetry.
+**Just get Murmur.** Tap a key, talk, tap again — your words are typed into whatever app you're in.
+Slack, Notes, your browser, your code editor, Terminal, email, ChatGPT… anywhere you can type, you can talk.
+
+- 🆓 **Free forever.** MIT licensed. No subscription, no account, no paywall, no telemetry.
+- 🔓 **Open source.** Read every line (~3,300 of Swift), change it, ship your own version.
+- ⚡ **Dead easy.** One key. That's the whole app.
+- 🍎 **Native Mac.** Real Liquid Glass bar that drops out of the top of your screen like a Dynamic Island. No Electron.
 
 <!-- Add a screen recording / GIF here: it is the single biggest thing for stars. -->
 
-## Why Murmur
+## What you get
 
 - **One key.** Tap **Right ⌥** to start, tap again to insert. Hands-free, as long as you like.
 - **Optional hold-to-talk.** Turn it on in Settings: hold a key, release to insert.
